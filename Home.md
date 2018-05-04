@@ -23,3 +23,6 @@ Welcome to the TheVerySpecialProject wiki!
 
 * Keep an eye on this wiki, as it will be updated with stuff
 * I encourage you to use wiki pages to document interfaces of your modules/and write down significant negotiation results so that they are not lost to time
+
+### Miscellaneous guides
+* [[How to install MongoDB|Howto: install MongoDB(windows)]]
