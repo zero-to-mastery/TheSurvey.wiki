@@ -27,3 +27,4 @@ Welcome to the TheVerySpecialProject wiki!
 
 ### Miscellaneous guides
 * [[How to install MongoDB|Howto: install MongoDB(windows)]]
+* [[Use mocha/chai to run unit tests|Testing our code]]
