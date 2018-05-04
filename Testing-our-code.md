@@ -7,7 +7,7 @@ The *package.json* file now contains instructions that allow using [mocha](https
 ### An example of a test file
 
 ```javascript
-const chai = require('chai');
+const {expect} = require('chai');
 
 // Creates a test suite named "Test suite"
 describe("Test suite", function(){
@@ -15,7 +15,7 @@ describe("Test suite", function(){
     it("should equal 4", function(){
         // describe() and it() are parts of mocha, they are used to create test suites and test cases
         // We are using chai to do the assertions and test stuff.
-        chai.expect(2+2).to.equal(4);
+        expect(2+2).to.equal(4);
     });
 });
 ```
