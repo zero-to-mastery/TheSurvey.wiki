@@ -15,7 +15,7 @@ storage:
    dbPath: c:\data\db 
 ```
 5. After installation, open windows console in **administrator mode**. Type following command:
-> sc.exe create MongoDB binPath= "\"C:\Program Files\MongoDB\Server\3.6\bin\mongod.exe\" --service --config=\"C:\Program Files\MongoDB\Server\3.6\mongod.cfg\"" DisplayName= "MongoDB" start= "auto"
+> sc.exe create MongoDB binPath= "\\"C:\Program Files\MongoDB\Server\3.6\bin\mongod.exe\\" --service --config=\\"C:\Program Files\MongoDB\Server\3.6\mongod.cfg\\"" DisplayName= "MongoDB" start= "auto"
 
 Be careful when typing this, *sc* expects spaces after each "=" character (except the `--config=` one, as this one is for mongod.exe itself)
 
